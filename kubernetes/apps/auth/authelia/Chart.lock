@@ -1,9 +1,9 @@
 dependencies:
 - name: authelia
   repository: https://charts.authelia.com
-  version: 0.11.22
+  version: 0.11.23
 - name: app-template
   repository: oci://ghcr.io/bjw-s-labs/helm
   version: 5.3.0
-digest: sha256:7c91291f25dd58566f6d396604d3e534a3ac754624621a56fe2a16cd106c8b01
-generated: "2026-10-10T19:43:58.115415481Z"
+digest: sha256:a9a0e0762dc33dd1228258c1bc5df5a6d9163624efa387af27bfd9dbbd7f00a0
+generated: "2026-11-29T15:00:43.852675668Z"
