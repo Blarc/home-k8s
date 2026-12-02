@@ -7,7 +7,7 @@ app-template:
         app:
           image:
             repository: ghcr.io/scryer-media/scryer
-            tag: 0.23.1@sha256:fbb07992431246b9ff431cf08dd3617c185060f82d2d734e19aa16aad8dad391
+            tag: 0.23.3@sha256:68eb0e7d99f177524159c63f232e8f5176f2e03ab1d1233a18aae4cc9941c693
             pullPolicy: Always
           env:
             SCRYER_BIND: 0.0.0.0:8080
