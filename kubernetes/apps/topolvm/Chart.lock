@@ -1,6 +1,6 @@
 dependencies:
 - name: topolvm
   repository: https://topolvm.github.io/topolvm
-  version: 17.3.1
-digest: sha256:b2a50a4495695606ca18665dc67b5f923faaf11138b814fb64fd582797c22056
-generated: "2026-11-22T07:45:23.450329773Z"
+  version: 17.4.0
+digest: sha256:fb674a390b9b680a7c97c45429d2fba93b98ffb84e34c42054528a85e903037d
+generated: "2026-12-05T12:56:35.235124659Z"
