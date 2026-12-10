@@ -18,7 +18,7 @@ app-template:
         configure-domains:
           image: &image
             repository: ghcr.io/the-djmaze/snappymail
-            tag: v2.38.2
+            tag: v3.3.1
           command:
             - /bin/sh
             - -ec
