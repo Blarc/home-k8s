@@ -1,6 +1,6 @@
 dependencies:
 - name: radar
   repository: https://skyhook-io.github.io/helm-charts
-  version: 1.23.1
-digest: sha256:15ffcc139b1a1019a9f8ee4dce5764c2c2af4e291ff797851a6623e3759d3ea6
-generated: "2026-12-04T21:23:59.578462119Z"
+  version: 1.24.0
+digest: sha256:d36d7b346276f0fcd545897524e118c791f72a2103b7a83e19dc540c0cc259f3
+generated: "2026-12-16T15:50:51.190465105Z"
