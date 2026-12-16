@@ -1,6 +1,6 @@
 dependencies:
 - name: coredns
   repository: oci://ghcr.io/coredns/charts
-  version: 1.50.8
-digest: sha256:3800bda4595581d1ed6b72591aa3932be3a953777d77bb3778ee20999408bfa6
-generated: "2026-11-16T17:55:12.931990193Z"
+  version: 1.50.10
+digest: sha256:fcd981b21f1ceb7fe3d9b795cd160ce04cfd9dbc340aee4fa01ad59fc6270fd7
+generated: "2026-12-16T04:05:39.411280308Z"
