@@ -13,7 +13,7 @@ ARG VALS_VERSION=0.53.0
 # renovate: datasource=github-releases depName=FiloSottile/age
 ARG AGE_VERSION=1.4.0
 # renovate: datasource=github-releases depName=jkroepke/helm-secrets
-ARG HELM_SECRETS_VERSION=4.7.11
+ARG HELM_SECRETS_VERSION=4.7.12
 
 # vals or sops
 ENV HELM_SECRETS_BACKEND="sops" \
