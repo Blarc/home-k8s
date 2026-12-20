@@ -48,7 +48,7 @@ argo-cd:
         memory: 512Mi
     image:
       repository: ghcr.io/blarc/home-k8s/argo-cd
-      tag: v3.6.7-10df1cde
+      tag: v3.6.7-44dce918
       imagePullPolicy: Always
     imagePullSecrets:
       - name: argocd-gitlab-registry-secret
