@@ -3,11 +3,26 @@ app-template:
     audiobookshelf:
       annotations:
         reloader.stakater.com/auto: "true"
-      containers:
-        app:
-          image:
+      initContainers:
+        # Workaround for v3 startup failures with a read-only root filesystem.
+        # https://github.com/advplyr/audiobookshelf/issues/5876
+        copy-client-build:
+          image: &image
             repository: ghcr.io/advplyr/audiobookshelf
             tag: 3.0.0
+          command:
+            - /bin/sh
+            - -ec
+            - |
+              find /next -mindepth 1 -maxdepth 1 -exec rm -rf {} +
+              cp -R /app/client-react/.next/. /next/
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities: { drop: [ "ALL" ] }
+      containers:
+        app:
+          image: *image
           env:
             TZ: Europe/Ljubljana
           probes:
@@ -61,6 +76,15 @@ app-template:
                 type: PathPrefix
                 value: /
   persistence:
+    # Audiobookshelf v3 rewrites its Next.js build and writes runtime caches here.
+    client-build:
+      type: emptyDir
+      advancedMounts:
+        audiobookshelf:
+          copy-client-build:
+            - path: /next
+          app:
+            - path: /app/client-react/.next
     config:
       type: persistentVolumeClaim
       storageClass: topolvm-thin-retain
