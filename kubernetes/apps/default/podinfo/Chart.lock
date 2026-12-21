@@ -1,6 +1,6 @@
 dependencies:
 - name: podinfo
   repository: oci://ghcr.io/stefanprodan/charts
-  version: 7.0.0
-digest: sha256:7dd2b90e7684e0d7ff2dd5939881612a9c18fef2c3ccfc9a8d5306c55ca054b8
-generated: "2026-12-07T10:59:06.116348799Z"
+  version: 7.1.0
+digest: sha256:23e9c92abe424faa46cdaca8ddadabb2e5a8aea5a27983aabfa6b59408caba3e
+generated: "2026-12-21T16:37:41.288043043Z"
