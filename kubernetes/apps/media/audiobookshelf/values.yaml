@@ -9,7 +9,7 @@ app-template:
         copy-client-build:
           image: &image
             repository: ghcr.io/advplyr/audiobookshelf
-            tag: 3.0.0
+            tag: 3.0.1
           command:
             - /bin/sh
             - -ec
