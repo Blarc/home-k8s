@@ -1,6 +1,6 @@
 dependencies:
 - name: securo
   repository: oci://ghcr.io/securo-finance/charts
-  version: 0.27.0
-digest: sha256:51d53088911c7abe03cf8c61e927beeeecd16f968cc764ce1bf908f14b6ce187
-generated: "2026-12-16T04:07:55.285894894Z"
+  version: 0.28.0
+digest: sha256:43cb11a41b1e91d695b4ff25fb68dd2deb19bddc5ff06311558854d8fcec864e
+generated: "2026-12-21T23:28:29.385817837Z"
