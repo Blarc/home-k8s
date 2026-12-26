@@ -7,7 +7,7 @@ app-template:
         app:
           image:
             repository: docker.io/droppedneedle/droppedneedle
-            tag: latest@sha256:38d702f5ef14fa8c3f028e916011e1fe93a8a2b10452c72e2f6f27e3031356ef
+            tag: latest@sha256:c72e1043697c1653382a71cd54fd55ca8f2b6d6e496bcd2baa3913eb2b184eae
           env:
             PORT: &containerPort 8688
             TZ: Europe/Ljubljana
