@@ -6,7 +6,7 @@ app-template:
           image:
             repository: ghcr.io/theduffman85/crowdsec-web-ui
             # renovate: datasource=docker depName=ghcr.io/theduffman85/crowdsec-web-ui
-            tag: 2026.12.12@sha256:6f5b0a792bec556f662eb0ba4456eb3476033531bd77bfeb009d37c388446e64
+            tag: 2026.12.13@sha256:24c4a1a1ec68653b07a533f1a80358dc5fad548037fdf05a086e6358b0b94646
           env:
             CONFIG_AUTH_ENABLED: "true"
             CONFIG_INSTANCE_LAPI_URL: http://crowdsec-service.crowdsec.svc.cluster.local:8080
