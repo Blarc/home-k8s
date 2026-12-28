@@ -43,6 +43,13 @@ spec:
   ignoreApplicationDifferences:
     - jqPathExpressions:
         - .spec.source.helm.parameters
+  # Authelia's chart references an external JSON schema, which Helm no longer supports.
+  # Remove this workaround once https://github.com/helm/helm/pull/33167 is released and included in Argo CD.
+  templatePatch: |
+    spec:
+      source:
+        helm:
+          skipSchemaValidation: {{`{{ eq .path.path "kubernetes/apps/auth/authelia" }}`}}
   template:
     metadata:
       # kubernetes/apps/authentik to authentik
