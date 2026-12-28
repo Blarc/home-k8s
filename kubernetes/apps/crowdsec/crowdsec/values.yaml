@@ -66,6 +66,7 @@ crowdsec:
       - namespace: traefik
         podName: traefik-*
         program: traefik
+        poll_without_inotify: true
     env:
       - name: COLLECTIONS
         value: "crowdsecurity/traefik crowdsecurity/base-http-scenarios crowdsecurity/http-cve"
