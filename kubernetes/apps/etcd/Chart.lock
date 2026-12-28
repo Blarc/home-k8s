@@ -1,6 +1,6 @@
 dependencies:
 - name: app-template
   repository: oci://ghcr.io/bjw-s-labs/helm
-  version: 5.3.0
-digest: sha256:b84624e40dc35bae6ed1469097f455c7d94c672299be761f56f0db33785674f2
-generated: "2026-10-10T19:44:16.448680674Z"
+  version: 5.5.2
+digest: sha256:525a72ca0dcf717c7a6991a870c29fd26219e1582144bf7e323eeb5264f21094
+generated: "2026-12-28T19:22:55.302821913Z"
