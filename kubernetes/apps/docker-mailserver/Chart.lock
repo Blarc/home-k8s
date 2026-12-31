@@ -1,6 +1,6 @@
 dependencies:
 - name: docker-mailserver
   repository: https://docker-mailserver.github.io/docker-mailserver-helm
-  version: 8.0.1
-digest: sha256:8a6c39e6aac9c1d02eae7c07e4c9f9d697cb40df52cfae0c29105e958bd3e454
-generated: "2026-12-27T00:21:40.662918385Z"
+  version: 8.0.2
+digest: sha256:436ea0f51f259d5d7bd79f033463799a77ff42cb55bcdebf3344b1ad0fa65e9d
+generated: "2026-12-31T07:40:45.634335916Z"
